@@ -1,5 +1,7 @@
 # Verify bot
 
+<img src="assets/icon.png" width="128">
+
 Verify bot is the skill a Grok Bot loads after it creates or tunes another bot. It proves the live profile, rules, paths, skills, Drive folder, and routines match the intended job. The check is read-only.
 
 ## Install
