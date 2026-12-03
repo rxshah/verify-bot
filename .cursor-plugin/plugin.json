@@ -1,0 +1,20 @@
+{
+  "name": "verify-bot",
+  "displayName": "Verify bot",
+  "version": "1.0.0",
+  "description": "Proves a Grok Bot's profile, paths, skills, Drive folder, and routines match its job.",
+  "author": {
+    "name": "Rushabh Shah"
+  },
+  "homepage": "https://github.com/rxshah/verify-bot",
+  "repository": "https://github.com/rxshah/verify-bot",
+  "license": "MIT",
+  "keywords": [
+    "verify-bot",
+    "grok-bot",
+    "audit",
+    "profile"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}
